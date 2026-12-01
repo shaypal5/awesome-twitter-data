@@ -131,6 +131,8 @@ Labelled and benchmark datasets
 Metadata, ratings, and user datasets
 ------------------------------------
 
+* `FameMetric follower-count concentration <https://famemetric.com/en/research/follower-concentration?via=fm-awesome-twitter-data>`_ [12 aggregate rows, 4 for X] - Metadata; CSV of summed follower counts and list sizes at rank cutoffs in dated X, Instagram, and Facebook samples. The X observations span November 16–20, 2026. The CSV contains no account identifiers or posts.
+
 * `MovieTweetings <https://github.com/sidooms/MovieTweetings>`_ {`MIT`_} [725k] - Metadata; live movie rating dataset collected from Twitter.
 
 * `Twitter User Sample (Tweets Loud and Quiet) <https://github.com/jonbruner/twitter-analysis>`_ {`MPL 2.0`_} [400k] - Metadata; Twitter account metadata scraped between September 17, 2013 and October 19, 2013 for the `"Tweets loud and quiet" article <https://www.oreilly.com/ideas/tweets-loud-and-quiet>`_.
