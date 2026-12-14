@@ -216,6 +216,8 @@ Data Collection
 
 * `TweetClaw <https://github.com/Xquik-dev/tweetclaw>`_ {`MIT`_} [OpenClaw plugin] - Collect X/Twitter data through Xquik from OpenClaw: search tweets and replies, export followers, look up users, monitor tweets, receive webhooks, review media workflows, and run giveaway draws.
 
+* `XFeedAPI <https://xfeedapi.com/docs/batch-tweets>`_ - A pay-as-you-go API for retrieving available public posts from batches of up to 50 tweet IDs.
+
 
 Analysis
 --------
